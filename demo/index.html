@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a fictional enterprise portfolio in a free browser-only interactive preview.">
+<meta name="color-scheme" content="light">
+<title>ERP Portfolio Studio | Interactive demo</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="shell">
+<aside class="rail" aria-label="Workspace navigation">
+  <div class="brand"><div class="brandmark" aria-hidden="true">◆</div><div><strong>ERP<span> / </span></strong><br><span class="brandline">PORTFOLIO STUDIO</span></div></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="navigation">
+    <button class="nav active" data-view="overview"><span aria-hidden="true">▦</span> Overview</button>
+    <button class="nav" data-view="projects"><span aria-hidden="true">▤</span> Projects</button>
+    <button class="nav" data-view="work"><span aria-hidden="true">◉</span> My work <span id="work-count" class="nav-count"></span></button>
+    <button class="nav" data-view="schedule"><span aria-hidden="true">▥</span> Roadmap</button>
+    <button class="nav" data-view="reports"><span aria-hidden="true">▧</span> Reports</button>
+    <button class="nav" data-view="present"><span aria-hidden="true">▣</span> Present</button>
+  </nav>
+  <div class="rail-foot"><span class="mini-mark" aria-hidden="true">◇</span><div><strong>Averlyn Works Group</strong><small>Fictional enterprise</small></div></div>
+</aside>
+<div class="workspace">
+<header class="topbar">
+  <div class="crumb"><span>Averlyn Works Group</span><span class="chevron" aria-hidden="true">›</span><strong id="crumb">Overview</strong></div>
+  <div class="top-actions">
+    <label class="sr-only" for="company">Company</label><select id="company">
+      <option value="IE">Ireland · EUR</option><option value="UK">United Kingdom · GBP</option><option value="DE">Germany · EUR</option><option value="NL">Netherlands · EUR</option><option value="ALL">All companies · Group EUR</option>
+    </select>
+    <div class="search-wrap"><span aria-hidden="true">⌕</span><label for="search" class="sr-only">Search projects</label><input id="search" type="search" placeholder="Search projects" autocomplete="off"></div>
+    <button type="button" class="quiet" id="reset">Reset demo</button>
+    <span class="demo-badge"><i></i> Synthetic data</span>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <div class="intro"><div class="eyebrow"><span class="statusdot"></span> INTERACTIVE BROWSER PREVIEW <span class="sample">· 18 MAR 2027</span></div><div class="intro-row"><div><h1 id="page-title">Portfolio overview</h1><p id="subtitle"></p></div><div class="intro-buttons"><button id="guide" class="btn outline">Quick tour</button><button id="present" class="btn primary"><span aria-hidden="true">▣</span> Present</button></div></div></div>
+  <section id="content" aria-label="Current workspace view"></section>
+  <footer><span>Independent illustrative preview · no backend or live integration · fictional records only.</span><a href="https://github.com/amahesh83/erp-portfolio-studio-showcase/issues">Give honest feedback ↗</a></footer>
+</main>
+</div>
+</div>
+<dialog id="detail" aria-labelledby="detail-title"><div class="dialog-header"><div><div class="eyebrow">PROJECT REGISTER</div><h2 id="detail-title">Project information</h2></div><button class="icon-btn" data-close aria-label="Close dialog">×</button></div><div id="detail-content"></div></dialog>
+<dialog id="tour" aria-labelledby="tour-title"><div class="dialog-header"><div><div class="eyebrow">GET STARTED · 3 MINUTES</div><h2 id="tour-title">Explore the workspace</h2></div><button class="icon-btn" data-close aria-label="Close quick tour">×</button></div><div class="tour-content"><p>This simplified, browser-only experience is newly built for this showcase. No installation, account, CAP runtime or enterprise-system access is needed. The full application remains private.</p><ol><li><b>Review the portfolio.</b> See seven Ireland projects, health, budgets and forecast. Change the company to see the other fictional portfolios.</li><li><b>Investigate a problem.</b> Open Cold Chain Visibility and inspect the milestone, delivery risk and dependencies.</li><li><b>Take a sample action.</b> Use My work to mark an action complete or make a sample decision. Changes stay only in this page until reset or reload.</li><li><b>Prepare for the steering meeting.</b> Explore the roadmap, report comparison and board presentation. Download a fictional report CSV if useful.</li></ol><button type="button" class="btn primary" data-tour-close>Start exploring</button></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
