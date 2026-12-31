@@ -1,6 +1,6 @@
 # ERP Portfolio Studio
 
-**[Try live demo](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/)** | No sign-in, installation or SAP system needed.
+**[Try Studio](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/)** · **[Open Quorum boardroom](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/?view=quorum)** · **[Classic portfolio](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/?view=classic)** | No sign-in, installation or SAP system needed.
 
 
 Bring your projects, people, risks and executive decisions together in one collaborative workspace. ERP Portfolio Studio explores a focused, potentially lower-overhead approach to selected project and portfolio management workflows for small and medium-sized businesses. The goal is to reduce manual coordination and reporting and test commercial feasibility, not to claim parity with comprehensive enterprise portfolio management suites.
@@ -9,7 +9,11 @@ Bring your projects, people, risks and executive decisions together in one colla
 
 [![Portfolio and project management interactive preview](screenshots/live-preview.png)](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/)
 
-28 fictional projects across four companies. Select the screenshot or the link above to start exploring.
+28 fictional projects across four companies. Select the screenshot or link above to explore the modern Studio experience. The public browser version recreates the original visual designs in three interactive views.
+
+[![Quorum boardroom with original-style design and transcript](screenshots/live-quorum.png)](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/?view=quorum)
+
+[![Classic portfolio overview](screenshots/live-classic.png)](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/?view=classic)
 
 ## Screenshots of the separate local CAP proof of concept
 
@@ -34,14 +38,16 @@ Explore a fictional operating group, projects, budgets, forecasts, milestones an
 1. Start on the portfolio overview and review project health, budget, actual spend and forecast.
 2. Filter the portfolio by company or delivery health, then open a project.
 3. Explore Cold Chain Visibility and review its milestone, delivery risk and accountable team.
-4. Review actions, risks and schedule information to identify what needs attention before a steering meeting.
-5. Explore the executive reporting or presentation view, then reset the sample.
+4. Review actions, risks and schedule information to identify what needs attention before a steering meeting. Open the [Classic portfolio](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/?view=classic) to explore its Work, Projects, Schedule, Meeting, Reports and Settings sections.
+5. Open [Quorum boardroom](https://amahesh83.github.io/erp-portfolio-studio-showcase/demo/?view=quorum): explore its seven tabs, filters, audience/fullscreen controls, sample transcript and decision/action/risks.
+6. Use the supported local report exports or reset the sample.
 
 ## What the demo shows
 
 - Synthetic portfolio tracking, ownership, budgets, forecasts and project health.
 - Project drill-down, actions and risks, schedule and executive reporting.
-- A simplified in-browser demonstration with fictional projects and no live enterprise system connection.
+- Modern Studio workspace, Classic portfolio hub and Quorum boardroom; local synthetic interactions and HTML/TXT/CSV downloads.
+- A visual recreation with no live enterprise system connection. Actual CAP backend, production collaboration, authorization, publication and native office-format exports remain private or out of scope.
 
 ## If the demo does not open
 
